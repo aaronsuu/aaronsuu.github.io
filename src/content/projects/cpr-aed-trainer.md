@@ -23,6 +23,10 @@ So I built a CPR coach from digital logic. It is written in **SystemVerilog** an
 
 ![The trainer during compressions: HEX displays show "CPr 010" for the live rate, and the 16×16 LED board shows a red heart](/projects/cpr-aed-trainer/compressions.jpg)
 
+<div style="position: relative; width: 100%; padding-top: 56.25%; margin: 1.5rem 0;">
+  <iframe src="https://www.youtube-nocookie.com/embed/7v5qe4lU6Jk" title="FPGA Based CPR/AED Basic Life Support Trainer" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0; border-radius: 8px;"></iframe>
+</div>
+
 ### What a trainee sees
 
 Each step of the call has its own button, so the controls match the procedure being taught. A press on KEY[2] is one compression, and a press on KEY[1] is one breath. The left HEX displays spell out which step the trainee is on (`rDy`, `Chc`, `CPr`, `br`, `AnA`, `ShC`, `NSh`, `End`). The right displays show the live compression rate. The 16×16 LED board shows a picture for each step: a red heart for CPR, a breathing icon for breaths, a pulse line while the AED analyzes, and a yellow lightning bolt when it advises a shock.
